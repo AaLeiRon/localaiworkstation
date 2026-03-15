@@ -1,0 +1,10 @@
+
+langchain
+langchain-core
+langchain-community
+langchain-ollama
+streamlit
+requests
+psutil
+chromadb
+sentence-transformers
